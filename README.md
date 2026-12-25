@@ -37,11 +37,11 @@ The project follows a modular structure to ensure scalability and maintainabilit
 ## 🤝 Support My Work
 If you find this project useful or want to support my journey in **Robotics and Automation**, consider sponsoring me! Your support helps me continue building innovative open-source hardware and software solutions.
 
-👉 **[Sponsor me on GitHub](https://github.com/sponsors/santhoshh-maax)**
+👉 **[Sponsor me on GitHub](https://github.com/sponsors/Santhosh-PS22)**
 
 ---
 
 ## 👨‍💻 About the Developer
 **Santhosh Panneer Selvam** *Aspiring Robotics & Automation Engineer | B.E. Computer Science student* Focused on bridging the gap between hardware innovation and software excellence.
 
-[LinkedIn](https://www.linkedin.com/in/santhosh-p-547721358/) | [Portfolio](https://santhoshh-maax.github.io/portfolio/)
+[LinkedIn](https://www.linkedin.com/in/santhosh-p-547721358/) | [Portfolio](https://Santhosh-PS22.github.io/portfolio/)
